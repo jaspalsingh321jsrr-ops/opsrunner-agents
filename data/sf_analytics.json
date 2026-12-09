@@ -4,6 +4,30 @@
   "cost_usd": 0.234796,
   "runs": [
     {
+      "role": "analytics",
+      "ts": "2026-12-09T17:48:34",
+      "in": 0,
+      "out": 0,
+      "cost": 0.0,
+      "ok": false
+    },
+    {
+      "role": "sales",
+      "ts": "2026-12-09T17:48:34",
+      "in": 0,
+      "out": 0,
+      "cost": 0.0,
+      "ok": false
+    },
+    {
+      "role": "marketing",
+      "ts": "2026-12-09T17:48:34",
+      "in": 0,
+      "out": 0,
+      "cost": 0.0,
+      "ok": false
+    },
+    {
       "role": "director",
       "ts": "2026-12-09T00:20:57",
       "in": 0,
@@ -6378,33 +6402,24 @@
       "out": 0,
       "cost": 0.0,
       "ok": false
-    },
-    {
-      "role": "customer_success",
-      "ts": "2026-09-04T23:56:52",
-      "in": 0,
-      "out": 0,
-      "cost": 0.0,
-      "ok": false
-    },
-    {
-      "role": "sales",
-      "ts": "2026-09-04T23:56:52",
-      "in": 0,
-      "out": 0,
-      "cost": 0.0,
-      "ok": false
-    },
-    {
-      "role": "marketing",
-      "ts": "2026-09-04T23:56:52",
-      "in": 0,
-      "out": 0,
-      "cost": 0.0,
-      "ok": false
     }
   ],
   "errors": [
+    {
+      "role": "analytics",
+      "ts": "2026-12-09T17:48:34",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChraBVBWwe8nK8JwTCbXN, path: /v1/messages, type: invalid_request_error)"
+    },
+    {
+      "role": "sales",
+      "ts": "2026-12-09T17:48:34",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChraBURdQkJqrQpDvnwou, path: /v1/messages, type: invalid_request_error)"
+    },
+    {
+      "role": "marketing",
+      "ts": "2026-12-09T17:48:34",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChraBTSLv7mmAWrLxHkFP, path: /v1/messages, type: invalid_request_error)"
+    },
     {
       "role": "director",
       "ts": "2026-12-09T00:20:57",
@@ -6889,21 +6904,6 @@
       "role": "sales",
       "ts": "2026-11-26T08:01:47",
       "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChRBvJyn3pUSNK4TVzQSG'}"
-    },
-    {
-      "role": "marketing",
-      "ts": "2026-11-26T08:01:47",
-      "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChRBvJ6heBCjSJy8LyHiN'}"
-    },
-    {
-      "role": "compliance",
-      "ts": "2026-11-25T23:02:50",
-      "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChQUpcneo1xSKYZGmeBZ1'}"
-    },
-    {
-      "role": "security",
-      "ts": "2026-11-25T23:02:50",
-      "error": "Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChQUpc3ki3k1zmM368kp3'}"
     }
   ],
   "health": {
@@ -6920,11 +6920,11 @@
       "ok": false
     },
     "marketing": {
-      "last_run": "2026-12-08T04:56:37",
+      "last_run": "2026-12-09T17:48:34",
       "ok": false
     },
     "sales": {
-      "last_run": "2026-12-08T04:56:37",
+      "last_run": "2026-12-09T17:48:34",
       "ok": false
     },
     "customer_success": {
@@ -6980,7 +6980,7 @@
       "ok": false
     },
     "analytics": {
-      "last_run": "2026-12-08T04:56:38",
+      "last_run": "2026-12-09T17:48:34",
       "ok": false
     },
     "documentation": {
