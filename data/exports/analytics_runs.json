@@ -1,5 +1,13 @@
 [
   {
+    "role": "director",
+    "ts": "2026-12-10T04:38:50",
+    "in": 0,
+    "out": 0,
+    "cost": 0.0,
+    "ok": false
+  },
+  {
     "role": "analytics",
     "ts": "2026-12-09T17:48:34",
     "in": 0,
@@ -6386,14 +6394,6 @@
   {
     "role": "director",
     "ts": "2026-09-05T16:16:54",
-    "in": 0,
-    "out": 0,
-    "cost": 0.0,
-    "ok": false
-  },
-  {
-    "role": "analytics",
-    "ts": "2026-09-04T23:56:53",
     "in": 0,
     "out": 0,
     "cost": 0.0,
