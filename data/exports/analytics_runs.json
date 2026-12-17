@@ -1,5 +1,13 @@
 [
   {
+    "role": "listening",
+    "ts": "2026-12-17T12:50:21",
+    "in": 0,
+    "out": 0,
+    "cost": 0.0,
+    "ok": false
+  },
+  {
     "role": "customer_success",
     "ts": "2026-12-17T05:38:40",
     "in": 0,
@@ -6386,14 +6394,6 @@
   {
     "role": "devops",
     "ts": "2026-09-12T18:18:06",
-    "in": 0,
-    "out": 0,
-    "cost": 0.0,
-    "ok": false
-  },
-  {
-    "role": "frontend_engineer",
-    "ts": "2026-09-12T18:18:05",
     "in": 0,
     "out": 0,
     "cost": 0.0,
