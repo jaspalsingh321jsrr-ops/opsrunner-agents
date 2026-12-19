@@ -1,5 +1,20 @@
 [
   {
+    "id": "1cc6470a",
+    "agent": "director",
+    "dept": "Executive",
+    "manager": "HUMAN",
+    "title": "Director audit — 2026-12-19T17:56 UTC",
+    "status": "completed",
+    "high_risk": false,
+    "created_at": "2026-12-19T17:56:02",
+    "updated_at": "2026-12-19T17:56:02",
+    "quality": "0 recommendations",
+    "approved_by": "HUMAN-standing-order",
+    "note": null,
+    "output": "ERROR: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiBWqefwGwBTwmWAst9x6, path: /v1/messages, type: invalid_request_error)"
+  },
+  {
     "id": "295a634b",
     "agent": "customer_success",
     "dept": "Customer Success",
@@ -8983,20 +8998,5 @@
     "approved_by": null,
     "note": "Manager(coo) rejected: contains 'ERROR:' (auto-retries next cycle)",
     "output": "ERROR: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cfhe6jPPkiv9zdjYzKdih'}"
-  },
-  {
-    "id": "ea4d6aab",
-    "agent": "documentation",
-    "dept": "Knowledge",
-    "manager": "coo",
-    "title": "documentation run — 2026-10-04T18:05 UTC",
-    "status": "needs_revision",
-    "high_risk": false,
-    "created_at": "2026-10-04T18:05:41",
-    "updated_at": "2026-10-04T18:05:41",
-    "quality": "contains 'ERROR:'",
-    "approved_by": null,
-    "note": "Manager(coo) rejected: contains 'ERROR:' (auto-retries next cycle)",
-    "output": "ERROR: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cfhe6iW4wh5REtNxgAXdx'}"
   }
 ]
