@@ -4,6 +4,14 @@
   "cost_usd": 0.234796,
   "runs": [
     {
+      "role": "director",
+      "ts": "2026-12-23T19:43:10",
+      "in": 0,
+      "out": 0,
+      "cost": 0.0,
+      "ok": false
+    },
+    {
       "role": "listening",
       "ts": "2026-12-23T17:10:26",
       "in": 0,
@@ -6394,17 +6402,14 @@
       "out": 0,
       "cost": 0.0,
       "ok": false
-    },
-    {
-      "role": "documentation",
-      "ts": "2026-09-19T00:10:52",
-      "in": 0,
-      "out": 0,
-      "cost": 0.0,
-      "ok": false
     }
   ],
   "errors": [
+    {
+      "role": "director",
+      "ts": "2026-12-23T19:43:10",
+      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiKEF8gcfnFrb5Lz7U729, path: /v1/messages, type: invalid_request_error)"
+    },
     {
       "role": "listening",
       "ts": "2026-12-23T17:10:26",
@@ -6899,11 +6904,6 @@
       "role": "marketing",
       "ts": "2026-12-12T09:22:41",
       "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chwb2mujFJfpzTG5mcJEc, path: /v1/messages, type: invalid_request_error)"
-    },
-    {
-      "role": "director",
-      "ts": "2026-12-12T06:46:54",
-      "error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwP9iuTMVndcR39qCDy2, path: /v1/messages, type: invalid_request_error)"
     }
   ],
   "health": {
@@ -6992,7 +6992,7 @@
       "ok": false
     },
     "director": {
-      "last_run": "2026-12-22T20:01:57",
+      "last_run": "2026-12-23T19:43:10",
       "ok": false
     },
     "listening": {
