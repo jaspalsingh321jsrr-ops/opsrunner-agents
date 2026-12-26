@@ -1,5 +1,29 @@
 [
   {
+    "role": "analytics",
+    "ts": "2026-12-26T23:32:55",
+    "in": 0,
+    "out": 0,
+    "cost": 0.0,
+    "ok": false
+  },
+  {
+    "role": "sales",
+    "ts": "2026-12-26T23:32:55",
+    "in": 0,
+    "out": 0,
+    "cost": 0.0,
+    "ok": false
+  },
+  {
+    "role": "marketing",
+    "ts": "2026-12-26T23:32:55",
+    "in": 0,
+    "out": 0,
+    "cost": 0.0,
+    "ok": false
+  },
+  {
     "role": "director",
     "ts": "2026-12-26T18:26:17",
     "in": 0,
@@ -6369,30 +6393,6 @@
   },
   {
     "role": "security",
-    "ts": "2026-09-22T16:48:51",
-    "in": 0,
-    "out": 0,
-    "cost": 0.0,
-    "ok": false
-  },
-  {
-    "role": "designer",
-    "ts": "2026-09-22T16:48:51",
-    "in": 0,
-    "out": 0,
-    "cost": 0.0,
-    "ok": false
-  },
-  {
-    "role": "fullstack_engineer",
-    "ts": "2026-09-22T16:48:51",
-    "in": 0,
-    "out": 0,
-    "cost": 0.0,
-    "ok": false
-  },
-  {
-    "role": "recruiter",
     "ts": "2026-09-22T16:48:51",
     "in": 0,
     "out": 0,
