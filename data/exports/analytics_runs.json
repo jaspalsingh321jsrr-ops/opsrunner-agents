@@ -1,5 +1,29 @@
 [
   {
+    "role": "analytics",
+    "ts": "2026-12-31T12:07:46",
+    "in": 0,
+    "out": 0,
+    "cost": 0.0,
+    "ok": false
+  },
+  {
+    "role": "sales",
+    "ts": "2026-12-31T12:07:46",
+    "in": 0,
+    "out": 0,
+    "cost": 0.0,
+    "ok": false
+  },
+  {
+    "role": "marketing",
+    "ts": "2026-12-31T12:07:46",
+    "in": 0,
+    "out": 0,
+    "cost": 0.0,
+    "ok": false
+  },
+  {
     "role": "director",
     "ts": "2026-12-30T20:27:01",
     "in": 0,
@@ -6370,30 +6394,6 @@
   {
     "role": "marketing",
     "ts": "2026-09-26T04:46:32",
-    "in": 0,
-    "out": 0,
-    "cost": 0.0,
-    "ok": false
-  },
-  {
-    "role": "director",
-    "ts": "2026-09-25T18:05:19",
-    "in": 0,
-    "out": 0,
-    "cost": 0.0,
-    "ok": false
-  },
-  {
-    "role": "listening",
-    "ts": "2026-09-25T13:37:54",
-    "in": 0,
-    "out": 0,
-    "cost": 0.0,
-    "ok": false
-  },
-  {
-    "role": "customer_success",
-    "ts": "2026-09-25T13:37:52",
     "in": 0,
     "out": 0,
     "cost": 0.0,
