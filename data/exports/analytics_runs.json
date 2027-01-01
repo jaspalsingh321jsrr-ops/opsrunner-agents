@@ -1,5 +1,13 @@
 [
   {
+    "role": "director",
+    "ts": "2027-01-01T21:01:13",
+    "in": 0,
+    "out": 0,
+    "cost": 0.0,
+    "ok": false
+  },
+  {
     "role": "analytics",
     "ts": "2027-01-01T18:05:26",
     "in": 0,
@@ -6386,14 +6394,6 @@
   {
     "role": "marketing",
     "ts": "2026-09-29T16:27:49",
-    "in": 0,
-    "out": 0,
-    "cost": 0.0,
-    "ok": false
-  },
-  {
-    "role": "director",
-    "ts": "2026-09-28T20:14:40",
     "in": 0,
     "out": 0,
     "cost": 0.0,
