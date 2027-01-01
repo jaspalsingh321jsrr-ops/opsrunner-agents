@@ -1,4 +1,7 @@
 cost,in,ok,out,role,ts
+0.0,0,False,0,analytics,2027-01-01T18:05:26
+0.0,0,False,0,sales,2027-01-01T18:05:26
+0.0,0,False,0,marketing,2027-01-01T18:05:26
 0.0,0,False,0,knowledge_base,2027-01-01T09:38:01
 0.0,0,False,0,documentation,2027-01-01T09:38:00
 0.0,0,False,0,compliance,2027-01-01T09:38:00
@@ -796,6 +799,3 @@ cost,in,ok,out,role,ts
 0.0,0,False,0,sales,2026-09-29T16:27:49
 0.0,0,False,0,marketing,2026-09-29T16:27:49
 0.0,0,False,0,director,2026-09-28T20:14:40
-0.0,0,False,0,knowledge_base,2026-09-28T13:42:32
-0.0,0,False,0,documentation,2026-09-28T13:42:32
-0.0,0,False,0,analytics,2026-09-28T13:42:32
